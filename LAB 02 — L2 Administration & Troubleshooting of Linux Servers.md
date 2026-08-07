@@ -296,7 +296,4 @@ After completing this lab, you should be able to:
 
 ---
 
-> **Training Material**
->
-> **Linux L2 Admin & Patching — SOC Lab Guide**
-> **For SOC / Linux L2 Engineers | Internal Training Material | All Rights Reserved**
+
